@@ -33,7 +33,7 @@ h2{font-size:clamp(28px,8vw,36px);line-height:1.4;margin-bottom:12px}
 .sub{font-size:15.5px;margin-bottom:30px}
 .hero{padding-top:28px;gap:6px}
 .hero p{font-size:16.5px;margin:16px 0 24px}
-.hero .mas{order:-1;margin-top:30px}.hero .mas img.hero-mascot{width:min(175px,48%)!important;position:relative;left:calc(min(175px,48%)*-.12);justify-self:center}.hero .mas .orb:nth-child(1){width:62%!important}.hero .mas .orb:nth-child(2){width:46%!important}
+.hero .mas{order:-1;margin-top:46px}.hero .mas img.hero-mascot{width:min(175px,48%)!important;position:relative;left:calc(min(175px,48%)*-.12);justify-self:center}.hero .mas .orb:nth-child(1){width:62%!important}.hero .mas .orb:nth-child(2){width:46%!important}
 .flags{gap:8px;margin-top:22px;justify-content:center}.flags span{padding:5px 11px 5px 9px}.flags i{font-size:24px}.flags b{font-size:12px}
 .ab p:first-of-type{font-size:17px}.ab p{font-size:15.5px;margin-bottom:14px}
 .why-grid article,.mv>div,.p,.contact-form{border-radius:24px}
